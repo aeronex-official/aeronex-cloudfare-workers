@@ -1,5 +1,15 @@
 # AERONEX Cloudflare Workers
 
+## 2026-11-28 交接完成：原仓库部署 Workflow 已停用
+
+Magic 已确认库存查询开发与维护全部交接给 Jonathan。后续维护入口为公司仓库：https://github.com/aeronex-code-hub/AERONEX-Inventory-Tool。
+
+- 已在 GitHub 停用 `Deploy Cloudflare Worker`（`.github/workflows/deploy.yml`）。
+- 已回读确认状态为 `disabled_manually`；操作时无排队或运行中的任务需要取消。
+- 原仓库不再自动部署 Worker；源码、workflow 文件和历史记录保留。
+- 本次没有删除现有 Cloudflare Worker、Lark Bot、数据库或 Secrets，也未变更 Jonathan 的公司仓库。
+- 如需恢复，必须先与 Jonathan 确认部署目标和接管状态。本段为当前运行责任说明，下文自动部署描述属于历史记录。
+
 本仓库用于维护 AERONEX 库存查询系统的 Cloudflare Worker。
 
 ## 生产环境
